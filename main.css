@@ -55,13 +55,36 @@ h2 {
   font-family: "Super_Ramen", sans-serif;
   font-size: 11vw;
   letter-spacing: 0.5vw;
-  line-height: 10vw;
+  line-height: 8vw;
 }
 @media (min-width: 768px) {
   h2 {
     font-size: 88px;
     letter-spacing: 3px;
-    line-height: 71px;
+    line-height: 54px;
+  }
+}
+h2 span {
+  font-family: "Super_Ramen", sans-serif;
+  font-size: 8vw;
+  letter-spacing: 0.4vw;
+  line-height: 4vw;
+  margin-bottom: 2vw;
+}
+@media (min-width: 768px) {
+  h2 span {
+    font-size: 57px;
+    letter-spacing: 2.5px;
+    line-height: 28px;
+    margin-bottom: 0;
+  }
+}
+h2 span:nth-child(3) {
+  line-height: 9vw;
+}
+@media (min-width: 768px) {
+  h2 span:nth-child(3) {
+    line-height: 69px;
   }
 }
 
@@ -128,20 +151,6 @@ nav .nav-content .navbar-name h1 {
   font-weight: 900;
   font-size: 28px;
   line-height: 20px;
-}
-nav .nav-content .navbar-name h1 span {
-  display: none;
-}
-@media (min-width: 768px) {
-  nav .nav-content .navbar-name h1 span {
-    display: block;
-    width: -moz-fit-content;
-    width: fit-content;
-    margin-left: 5%;
-    font-family: "Truculenta", sans-serif;
-    font-size: 20px;
-    font-weight: 200;
-  }
 }
 nav .nav-content .navbar-name h1 a {
   text-decoration: none;
@@ -353,6 +362,11 @@ header .header-content .home-hi h2 {
   opacity: 0;
   visibility: hidden;
   transform: translateY(300px);
+}
+@media (min-width: 768px) {
+  header .header-content .home-hi h2 {
+    margin-bottom: 36px;
+  }
 }
 header .header-content .home-hi .button {
   opacity: 0;
@@ -649,7 +663,7 @@ header .header-content .home-hi .button {
      object-fit: cover;
   -o-object-position: center;
      object-position: center;
-  filter: brightness(0.3);
+  filter: brightness(0.2);
 }
 @media (min-width: 768px) {
   .about-section .image-background img {
@@ -700,6 +714,7 @@ header .header-content .home-hi .button {
 .about-section .about-content .txt-content p {
   font-size: 18px;
   font-weight: 300;
+  letter-spacing: 0.3px;
   margin-bottom: 20px;
 }
 .about-section .about-content .txt-content p span {
